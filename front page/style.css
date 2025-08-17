@@ -137,13 +137,18 @@ translate:(-50%,-50%);
    .containerimg{
     flex-direction: column;
     .item{
-        width: 90%;
+        width: 95%;
+        align-self: center;
+    }
+    .item h2{
+        font-size: 1.5rem;
     }
    }    
      .info{
     flex-direction: column;
     .infopic{
-        width: 100%;
+        width: 95%;
+        align-self: center;
     }
    }  
 }
