@@ -137,7 +137,7 @@ translate:(-50%,-50%);
    .containerimg{
     flex-direction: column;
     .item{
-        width: 100%;
+        width: 90%;
     }
    }    
      .info{
