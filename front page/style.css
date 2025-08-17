@@ -1,0 +1,155 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+   
+} 
+.navbar a{
+font-size: 1.3rem;
+margin-right: 20px;
+color: black;
+}
+a:hover{
+    text-decoration: underline;
+    scale: 1.05;
+}
+img{
+    width: 100%;
+    height: auto;
+}
+
+hr{
+    margin: 20px;
+}
+h1{
+    background-color: black;
+}
+.content{
+    
+    padding-left: 40px;
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+#element{
+    height: 30px;
+    font-size:large;
+    color: black;
+     
+}
+
+ .containerimg{
+  display: flex;
+  flex-wrap: wrap;
+   justify-content: center;
+} 
+.item:nth-child(1),
+.item:nth-child(2),
+.item:nth-child(3),
+.item:nth-child(4),
+.item:nth-child(5),
+.item:nth-child(6),
+.item:nth-child(7),
+.item:nth-child(8) {
+  height: 30%;
+  width: 22%;
+  margin: 10px;
+}
+ .about{
+    padding-left: 40px;
+    margin-top: 50px;
+    padding-bottom: 20px;
+ }
+ .about h5{
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 30PX;
+    font-size: small;
+}
+ .info{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+ }
+ .infopic:nth-child(1),
+.infopic:nth-child(2),
+.infopic:nth-child(3),
+.infopic:nth-child(4)
+ {
+    height: 33%;
+    width: 23%;
+    margin: 5px;
+}
+.info p{
+    margin: 5px;
+    padding: 5px;  
+    color: black;
+}
+.janame{
+ font-size: x-large;
+
+}
+.info button{
+    margin: 5px;
+    padding: 5px;
+    background-color: black;
+    color: white;
+}
+#element{
+font-size: large;
+    color: black;
+}
+.containerimg h2{
+       display: flex;
+    position: absolute;
+translate:(-50%,-50%);
+    color: white;
+    background-color: black;
+    font-style: italic;
+    font-size: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.contact h3{
+    margin: 25px
+}
+.contact h3{
+    background: none;
+    margin: 20px;
+}
+.form{
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.form input{
+    padding: 10px;
+    margin: 10px;
+    width: 95%;
+    border-radius: 5px;
+}
+.form button{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    margin-left: 10px;
+}
+.map{
+    margin: 40px;
+}
+@media only screen and (min-width:200px) and (max-width:900px)  {
+   .containerimg{
+    flex-direction: column;
+    .item{
+        width: 100%;
+    }
+   }    
+     .info{
+    flex-direction: column;
+    .infopic{
+        width: 100%;
+    }
+   }  
+}
+@media only screen and (min-width:200px)and (max-width:1500px)  {
+     .imgtext{
+        bottom: 60%;
+        font-size: smaller;
+     }
+} 
